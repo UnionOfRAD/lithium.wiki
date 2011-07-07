@@ -146,7 +146,7 @@ Control structures are for example `if`, `for`, `foreach`, `while`, `switch` etc
 
 	if (($a == $b) || ($a == c)) {
 		// Action 1.
-	} elseif (!($c ==$d) && ($a == $b)) {
+	} elseif (!($c == $d) && ($a == $b)) {
 		// Action 2.
 	} else {
 		// Default action.
