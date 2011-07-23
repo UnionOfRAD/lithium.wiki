@@ -15,13 +15,9 @@ Full integration with TextMate is provided through [lithium_textmate](http://dev
 
 ## VIM
 
-As per current published Lithium code standards:
+As per current published Lithium code standards. Here are some useful lines to add to `~/.vimrc` to ensure compliance:
 
-  (http://dev.lithify.me/lithium/wiki/standards/coding)
-
-Here are some useful lines to add to ~/.vimrc to ensure compliance:
-
-{{{
+```vim
 " Lithium configuration
 "-- Encoding
 set fileencodings=utf-8
@@ -52,7 +48,7 @@ nnoremap <silent> <F5> :let _s=@/<Bar>:%s/\s\+$//e<CR>:%s/  /\t/eg<Bar>:let @/=_
 :autocmd BufWritePre *.php setlocal binary
 :autocmd BufWritePre *.php setlocal noeol
 :autocmd BufWritePost *.php setlocal nobinary
-}}}
+```
 
 NOTICE: CakeMate is a 2-in-1 CakePHP shell and VIM plugin. Would be nice if someone were interested in porting to Lithium.
 (http://thechaw.com/cakemate/source/vendors/vim/plugins/cakephp.vim#highlight)
