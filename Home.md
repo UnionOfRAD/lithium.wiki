@@ -1,36 +1,43 @@
-# Welcome to Lithium!
+# Welcome to the Lithium Wiki!
 
-Lithium, the most RAD framework for PHP 5.3+ is focused on quality, speed, and flexibility.  It's a set of no-nonsense philosophies and tools that enable you to build better applications, in less time, without sacrificing quality or extensibility.
+This is where we keep and maintain several documents which aren't part of the official manual. These include introductive/informational documents as well technical specifications and those relating to core development in general.
 
-Lithium understands distributed storage and caching, queuing systems, [micro-dispatch frameworks](http://rad-dev.org/li3_ion/wiki), with integrated support for document oriented databases like CouchDB and MongoDB, alongside relational databases like MySQL and PostgreSQL.
+## Getting Started
 
-Lithium's architecture allows you to get your application up and running quickly, and still allows you to take control of the framework to support the requirements of your application.
+ * [What is Lithium?](https://github.com/UnionOfRAD/lithium/blob/master/README.md)
+ * [[Getting Help]]
+ * [[Community]]
+ * [The Manual](http://lithify.me/docs/manual)
+ * [API Documentation](http://lithify.me/docs/lithium)
+ * [The Lithium Blog](http://dev.lithify.me/lithium/wiki/blog)
 
-### Something for everybody
+## Development
 
-Lithium is a full-stack framework that provides structure and conventions for rapid development, but is built for extensibility and reuse, making it easy for you to [wiki:guides/using-in-external-apps integrate Lithium with your custom apps] and vice-versa.
+ * [[Roadmap]]
+ * [[Contributing]]
+ * [[Contributors]]
+ * [[Tools]]
+ 
+## Specifications
 
-### Features [with special thank you to PHP 5.3]
+Specifications (or _specs_ for short) help us taking Lithium even further. A spec either has _draft_ or _standard_ status and can hold nearly anything that may influence, align or guide the project in technical, visual or other theoretical ways.
 
-- Integrated Unit Testing (speed, quality) [thank you: closures, iterators]
-- Aspect Inspired Filter System (flexibility) [thank you: closures, lambdas, iterators]
-- Document Oriented Data Sources (speed, flexibility) [thank you: couchdb, mongodb]
-- Automatic output escaping (quality) [thank you: stream wrappers]
-- Extensible plugin support (flexibility) [thank you: namespaces]
-- Static Models with Object Oriented Results (speed, flexibility) [thank you: late static binding, iterators]
-- More, More, More....
+Drafts are the first step to a standard and are - in contrast to standards - incomplete or prototypical. Some drafts have already been partially implemented or influenced the development, others may not be _active_ anymore and kept for historical purposes. Standards have been fully implemented (technial specs) or respected/followed by the development team (non-technical specs).
 
-### Plugins
+### Standard
+ 
+ * [[Spec: Coding]]
+ * [[Spec: Documenting]]
+ * [[Spec: Visual Identity]]
 
-- [li3_docs](http://github.com/UnionOfRAD/li3_docs) : automatic documentation when following [these standards](http://rad-dev.org/lithium/wiki/standards)
-- [li3_lab](http://github.com/UnionOfRAD/li3_lab) : server and web frontend to share plugins and extensions
-- [li3_oauth](http://rad-dev.org/li3_oauth) : consumer/provider support for [Oauth standard](http://oauth.net)
-- [li3_queue](http://rad-dev.org/li3_queue) : make processes wait in line
-- [li3_bot](http://rad-dev.org/li3_bot) : interact with messaging services like irc
-- [li3_ponies](http://rad-dev.org/li3_ponies) : everyone wants one
+### Draft
 
+ * [[Spec: Ajax]] 
+ * [[Spec: Translating]]
+ * [[Spec: Access]]
+ * [[Spec: Globalization]]
+ * [[Spec: Error-Handling]]
+ * [[Spec: Documentation]]
+ * [[Spec: Logging]]
+ * [[Spec: Caching]]
 
-### Applications
-- [lithium_qa](http://github.com/UnionOfRAD/lithium_qa) : sanity checks for your code
-- [lithium_bin](http://github.com/UnionOfRAD/lithium_bin) : couchdb backed paste bin
-- [lithium_anologue](http://rad-dev.org/lithium_anologue) couchdb backed anonymous chat and log system of [anologue.com](http://anologue.com)
