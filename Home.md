@@ -16,7 +16,9 @@ This is where we keep and maintain several documents which aren't part of the of
  * [[Roadmap]]
  * [[Contributing]]
  * [[Contributors]]
- * [[Tools]]
+ * [[Editors]]
+ * [[Benchmarking]]
+ * [[Translation Tools]]
  
 ## Specifications
 
