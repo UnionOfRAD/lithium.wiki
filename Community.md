@@ -33,3 +33,12 @@ Anything more than one line of code should not be put in the IRC channels but in
 
 Be in the right place and direct questions at the group. Everyone is here to help, so only talk to an individual when you have already engaged them in the conversation. Private messages should only be used as a last resort.
 
+
+## Elsewhere
+
+Some of these presences are run by community members, some by the framework developers. Thus each one of them may vary in its _officialness_.
+
+ * [Union Of RAD on Twitter](https://twitter.com/#!/UnionOfRAD)
+ * [Follow the #li3 hashtag on Twitter](https://twitter.com/#!/search?q=%23li3)
+ * [Official Lithium last.fm group](http://www.last.fme/group/li3)
+ * [Lithium meetup group] (http://www.meetup.com/lithium/)
