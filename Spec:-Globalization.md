@@ -73,11 +73,8 @@ If we've got a HTTP request information can be easily parsed from the `Accept-La
 #### Use Cases
 
 1. A site is made available for different locales. Search engines should be able to index content for each locale easily.
-
 2. Gerald gives Emily an url, Emily expects the same content Gerald gets when pointing her browser to that url.
-
 3. A client without a profile (therefore without any explicit preference) uses an url which does not contain any locale information but expects the content to be globalized.
-
 4. A client issues a console request and wants to get globalized console output.
 
 ## Data
@@ -90,7 +87,7 @@ We need to deal with different kinds of sources for this data, but we don't want
 
 The class is able to **aggregate** data from different sources which allows to complement sparse data. Not all categories must be supported by an individual adapter.
 
-{{{
+```
 // Configures the runtime source.
 Catalog::config(array('runtime' => array('adapter' => 'Memory')));
 
@@ -102,7 +99,7 @@ Catalog::read('validation.postalCode', 'en_US');
 
 // Reads from just the runtime source.
 Catalog::read('validation.postalCode', 'en_US', array('name' => 'runtime'));
-}}}
+```
 
 Several adapters are available:
 
@@ -127,34 +124,28 @@ Data can either be stored directly below `resources/g11n` or in a subdirectory w
 #### Use Cases
 
 1. Norman is migrating code. He wants to keep the format i.e. translated messages are stored in because the translation team is used to this format.
-
 2. In order to cut down time needed for supporting a set of locales, data available through the CLDR should be used.
-
 3. The catalog class needs to be tested.
-
 4. A plugin provides g11n data.
-
 5. One application has with multiple, different sources of data. The PO format is used for translation whereas other data is available through the CLDR.
-
 6. Other classes in a framework need for i.e. rules for a specific locale.
-
 7. John wrote a small application and thinks keeping translation in an extra format would be too much.
 
 ## Translation of Static Messages
 
 Marking messages as translatable is done by using `$t()` and `$tn()` which are short-hands to `Message::translate()` with the addition of setting a default fallback message.
 
-{{{
+```
 $t('Look!');
 $tn('book', 'books', array('count' => 3));
-}}}
+```
 
 The functions can be retrieved through `Message::shortHands()`. To make them available in all templates you can use a filter to add those as content filters.
 
-{{{
+```
 extract(Message::shortHands());
 $bar = $t('Look!');
-}}}
+```
 
 ### Best Practices
 
@@ -169,9 +160,10 @@ Since the marked messages will later be translated by others it is important to 
 ### Placeholders
 
 When marking messages you can use standard `String::insert()`-style replacement.
-{{{
+
+```
 $t('Look! A {:color} bird!', array('color' => $t('red')));
-}}}
+```
 
 ### Plurals
 
@@ -185,11 +177,11 @@ n/a
 
 Especially very short messages have an ambiguous meaning. To aid translators determining the correct translation for a message there should be enough context given for the message. The easiest way is - if possible - to embed the context into the message itself or you can use the _context_ option.
 
-{{{
+```
 $t('manual'); // bad
 $t('Read the manual.'); // good
 $t('manual', array('context' => 'the installation manual')); // good alternative
-}}}
+```
 
 **Note**: The context option is not yet implemented.
 
@@ -197,29 +189,29 @@ $t('manual', array('context' => 'the installation manual')); // good alternative
 
 Passing the `'noop'` option to `Message::translate()` will result in the default being returned. Since the short-hand translation functions use `translate()` internally you can use the option to  just mark a string for translation without it being translated during runtime.
 
-{{{
+```
 $t('foo', array('noop' => true));
 $tn('foo', 'bar', array('noop' => true)); // we don't need to pass `'count'` in this case
-}}}
+```
 
-{{{
+```
 // File: a.php
 $t('foo', array('noop' => true)); // the extractor picks up `foo`
 
 // File: b.php
 $section = 'foo';
 $t($section);
-}}}
+```
 
 ### Knock Out
 
 If you're using templates which use the short-hand translation functions, but don't want to do any globalization you can disable the lookup of translations by using a filter. Keep in mind that you still need to include the functions as you otherwise would get missing function errors.
 
-{{{
+```
 Message::applyFilter('_translated', function($self, $params, $chain) {
 	return null;
 });
-}}}
+```
 
 ### Templates, Extraction
 
@@ -280,31 +272,31 @@ For the `Number` class a skeleton alongside a handful of tests already exists. T
 
 **Emily** has an images table with a title column and width and height columns where the length of each image should be stored in centimeter with a precision of 2. She now wants to display a nice table in the index view the decimal values formatted according to the users locale.
 
-{{{
+```
 foreach ($this->data['Image'] as $item) {
         echo $number->format($item['width'], array('places' => 2)) . ' cm';
 }
-}}}
+```
 
 Emily wants the users of the site to be able to add new images. She creates a form in the add view.
 
-{{{
+```
 echo $form->input('title');
 echo $form->input('width', array('after' => 'cm');
-}}}
+```
 
 Now Horst from Germany starts to fill out the form.  He enters the title `Grosses Bild` and the width for the image `1,20`. Now Tom from the United States starts to fill out the form. He enters the title `Large Image` and the width `1.20`. Both expect the form to submit successfully and that the value `1.2` is stored in the db.
 
 **Jonathan** just finished the blog tutorial and wants the created time for his blog post to be displayed according to the currently selected language.
 
-{{{
+```
 echo $time->nice($this->data['Post']['created']);
-}}}
+```
 
 He may also choose to disable automatic formatting because his blog is in english only.
 
-{{{
+```
 echo $time->nice($this->data['Post']['created'], array('language' => 'en'));
-}}}
+```
 
 
