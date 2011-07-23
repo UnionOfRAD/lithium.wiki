@@ -1,7 +1,3 @@
-## Document Status
-
-This specification is a draft. It does not necessarily reflect the most recent changes to the code.
-
 ## Abstract
 
 Globalization (a term for the combination of internationalization and localization and abbreviated to _g11n_) makes it possible to adapt software to different languages, scripts and regional differences. This document describes the approach Lithium takes towards globalizing software.
