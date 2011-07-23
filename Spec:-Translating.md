@@ -40,7 +40,6 @@ The upcoming and current status of translation should be made transparent to all
 - lithium press releases
 - lithium guides
 - lithium tutorials
-- lithium welcome page on rad-dev.org
 
 ### String Freezes
 
