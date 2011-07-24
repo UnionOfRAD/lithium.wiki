@@ -40,5 +40,5 @@ Some of these presences are run by community members, some by the framework deve
 
  * [Union Of RAD on Twitter](https://twitter.com/#!/UnionOfRAD)
  * [Follow the #li3 hashtag on Twitter](https://twitter.com/#!/search?q=%23li3)
- * [Official Lithium last.fm group](http://www.last.fme/group/li3)
+ * [Official Lithium last.fm group](http://www.last.fm/group/li3)
  * [Lithium meetup group] (http://www.meetup.com/lithium/)
