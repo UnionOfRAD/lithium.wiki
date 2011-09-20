@@ -1,6 +1,6 @@
 ### Chat
 
-Currently the fastest way to get in contact with the core developers and community as a whole is through IRC, on irc.freenode.net server. There you can join the #li3 channel for general discussion and support for the framework or join #li3-core to be involved in the core developments.
+Currently the fastest way to get in contact with the core developers and the community as a whole is through IRC, on the `irc.freenode.net` server. There you can join the #li3 or #li3-core channels. We suggest to use an IRC client or alternatively [Freenode's Webchat interface](http://webchat.freenode.net/).
 
 `#li3` ([logs](http://lithify.me/en/bot/logs/li3)) 
 
@@ -8,7 +8,7 @@ This channel is for general discussion and support questions.
 
 `#li3-core` ([logs](http://lithify.me/en/bot/logs/li3-core)) 
 
-This channel is for discussing issues and development within the core library.
+This channel is for discussing issues and development within the core library. Join us if you're interested in developing Lithium's internals or core plugins.
 
 _Anything more than one line of code should not be put in the IRC channels, but instead use [the pastium pastebin](http://pastium.org)._
 
