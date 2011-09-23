@@ -2,7 +2,7 @@ This is the set of features that the Lithium team is focusing on in the near-ter
 
 ### Session/Cookie Handling
 
-  - A strategy to encrypt cookie data
+  - <strike>A strategy to encrypt cookie data</strike>
 
 ### Model
 
