@@ -12,7 +12,7 @@ This is the set of features that the Lithium team is focusing on in the near-ter
 
 ### Test Suite
 
-  - Implement JSON display formats for test data
+  - <strike>Implement JSON display formats for test data</strike>
   - Switch to Xdebug's ignored lines filter
 
 ### Error Handling System
