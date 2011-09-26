@@ -30,6 +30,7 @@ Drafts are the first step to a standard and are - in contrast to standards - inc
 ### Standard
  
  * [[Spec: Coding]]
+ * [[Spec: Testing]]
  * [[Spec: Documenting]]
  * [[Spec: Visual Identity]]
 
