@@ -7,9 +7,7 @@ This document is an extension of [[Spec: Coding]]. The goal of this document is 
 Class names should be the name of the class you are testing with the `Test` suffix.
 
 ```php
-class ObjectTest extends \lithium\test\Unit {
-
-}
+class ExampleTest extends \lithium\test\Unit {}
 ```
 
 ## Mocks
@@ -19,9 +17,7 @@ Often you need to create a mock class to override some functionality of the clas
 ```php
 namespace lithium\tests\mocks\http;
 
-class MockSocket extends \lithium\util\Socket {
-
-}
+class MockExample extends \lithium\util\Example {}
 ```
 
 In the above example we are going to be using the Mock to test a class in the `lithium\http` namespace.
@@ -43,6 +39,33 @@ $this->assertTrue($result);
 $this->assertFalse($result);
 $this->assertNull($result);
 // ...
+```
+
+## Isolation 
+
+It is very important that a test runs as part of a sequence of tests without being affected by previous tests or in turn itself affecting tests that run afterwards. All tests need to be correctly isolated. Changes to global state or i.e. configurations must be backed up and than restored after the test run.  
+
+### Backing up and Restoring
+
+Two methods are relevant for backing up and restoring global state. Within `setUp()` the current state is by convention backed up into the `$_backup` property of the test class. In `tearDown()` the state is restored.
+
+```php
+class ExampleTest extends \lithium\test\Unit {
+
+    protected $_backup = array();
+
+    public function setUp() {
+        $this->_backup['catalog'] = Catalog::config();
+        Catalog::config(array(
+            'runtime' => array('adapter' => new Memory())
+        ));
+    }
+
+    public function tearDown() {
+        Catalog::reset();
+        Catalog::config($this->_backup['catalog']);
+    }
+}
 ```
 
 ## Coverage
