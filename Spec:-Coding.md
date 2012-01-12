@@ -118,83 +118,85 @@ However there are a few exceptions to the spacing rule<sup>?</sup>:
 5. Negative **literal** integers or floats must have the minus sign directly attached.
 
 6. Minus signs involved in negations of i.e. variables can be spaced or directly attached.
-
-	$x--;
-	$x++;
-	!$x;
-	-23;
-	- $x;
-	-$x;
-	case 'x':
-	:x
-
+```
+$x--;
+$x++;
+!$x;
+-23;
+- $x;
+-$x;
+case 'x':
+:x
+```
 In order to increase readability of the code it is allowed to use spaces **or** tabs before operators in certain cases.
 
 1. Multiple function calls.
-
 2. Concatenating a long message.
+```
+$those    = examples($are);
+$the      = best($ones);
 
-	$those    = examples($are);
-	$the      = best($ones);
-
-	$message  = 'this message is spread over ';
-	$message .= 'multiple lines.';
-
+$message  = 'this message is spread over ';
+$message .= 'multiple lines.';
+```
 
 ## Control Structures
 Control structures are for example `if`, `for`, `foreach`, `while`, `switch` etc. Below, an example with `if`:
-
-	if (($a == $b) || ($a == c)) {
-		// Action 1.
-	} elseif (!($c == $d) && ($a == $b)) {
-		// Action 2.
-	} else {
-		// Default action.
-	}
+```
+if (($a == $b) || ($a == c)) {
+	// Action 1.
+} elseif (!($c == $d) && ($a == $b)) {
+	// Action 2.
+} else {
+	// Default action.
+}
+```
 
 In the control structures there should be **1 (one) space before** the first parenthesis and **1 (one) space between** the last parenthesis and the opening bracket.
 
 **Always use curly brackets** in control structures, even if they are not needed. They increase the readability of the code, and they give you fewer logical errors.<sup>?</sup>
 
 Opening curly brackets should be placed on the same line as the control structure.<sup>?</sup>  Closing curly brackets should be placed on new lines, and they should have same indentation level as the control structure.<sup>?</sup> The statement included in curly brackets should begin on a new line, and code contained within it should gain a new level of indentation.
+```
+// Bad - no brackets, badly placed statement.
+if ($foo == $bar) $foo++;
 
-	// Bad - no brackets, badly placed statement.
-	if ($foo == $bar) $foo++;
+// Bad - no brackets.
+if ($foo == $bar)
+	$foo++;
 
-	// Bad - no brackets.
-	if ($foo == $bar)
-		$foo++;
-
-	// Good.
-	if ($foo == $bar) {
-		$foo++;
-	}
+// Good.
+if ($foo == $bar) {
+	$foo++;
+}
+```
 
 Instead of complex `elseif` constructs consider using stacked `if`s.
-
-	if ($foo == $bar) {
-		// Action 1.
-	}
-	if ($foo == 'bar') {
-		// Action 2.
-	}
-
+```
+if ($foo == $bar) {
+	// Action 1.
+}
+if ($foo == 'bar') {
+	// Action 2.
+}
+```
 ### Switch Statements
 
 The control portions of switch blocks should follow a consistent indent pattern, such that the closing `break` statement should be indented to the **same level** as the corresponding opening `case` statement.
-
-	switch ($foo) {
-		case "first":
-			// Do something.
-		break;
-		case "second":
-			// Do something.
-		break;
-		case "third":
-		case "fourth":
-			// Do another thing.
-			return $bar;
-	}
+```
+switch ($foo) {
+	case "first":
+		// Do something.
+	break;
+	case "second":
+		// Do something.
+	break;
+	case "third":
+	case "fourth":
+		// Do another thing.
+		return $bar;
+}
+```
 
 Return statements should always be indented one level greater than their corresponding `case` statements, even if the `return` is the last statement in the block.
 
@@ -207,11 +209,12 @@ Parentheses _may_ be added to the conditional expression or entire ternary state
 ## Variables
 
 Variable names should be as descriptive as possible, but also as short as possible. Normal variables should start with a lowercase letter, and should be written in [wiki:CamelBack camelBack] in case of multiple words. Note that even variables containing objects must **not** start with a capital letter.
-
+```
 	$user = 'John';
 	$users = array('John', 'Hans', 'Arne');
 
 	$dispatcher = new Dispatcher();
+```
 
 Array keys used in `$options`/results arrays should be formatted according to the same rules as properties/variables.
 
