@@ -5,10 +5,10 @@ This is where we keep and maintain several documents which aren't part of the of
 ## Getting Started
 
  * [What is Lithium?](https://github.com/UnionOfRAD/lithium/blob/master/README.md)
- * [Participate (Getting Help)](https://github.com/UnionOfRAD/lithium/wiki/Participate)
- * [[Community]]
+ * [**Participate / Get Help**](https://github.com/UnionOfRAD/lithium/wiki/Participate)
  * [The Manual](http://lithify.me/docs/manual)
  * [API Documentation](http://lithify.me/docs/lithium)
+ * [[About the Lithium Community]]
  * [Lithium Sphere](http://sphere.orchestra.io/)
  * [The Lithium Blog](http://dev.lithify.me/lithium/wiki/blog)
 
