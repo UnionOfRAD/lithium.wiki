@@ -10,6 +10,10 @@ This channel is for general discussion and support questions.
 
 This channel is for discussing core development. Join us if you're interested in developing internals or core plugins.
 
+### Stackoverflow
+
+With over 100 questions already tagged, ask yours on [stackoverflow.com](http://stackoverflow.com/questions/tagged/lithium) and [use the _lithium_ tag](http://stackoverflow.com/questions/tagged/lithium). 
+
 ### Sphere
 
 Lithium Sphere is the _communized sphere of influence_. Post, search and read about Lithium tutorials, apps, jobs, events, slides, podcasts and more. Sphere is developed by [Jon Adams](https://twitter.com/#!/pointlessjon) and is [open source](http://github.com/pointlessjon/sphere).
