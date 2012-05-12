@@ -8,7 +8,7 @@ This is where we keep and maintain several documents which aren't part of the of
  * [**Participate / Get Help**](https://github.com/UnionOfRAD/lithium/wiki/Participate)
  * [The Manual](http://lithify.me/docs/manual)
  * [API Documentation](http://lithify.me/docs/lithium)
- * [[About the Lithium Community]]
+ * About the Lithium [[Community]]
  * [Lithium Sphere](http://sphere.orchestra.io/)
  * [The Lithium Blog](http://dev.lithify.me/lithium/wiki/blog)
 
@@ -53,5 +53,4 @@ We keep RFCs as labeled tickets in our issue tracker:
 https://github.com/UnionOfRAD/lithium/issues?labels=rfc
 
 Feel free to open a new RFC in case you want to discuss the direction the framework is taking in a certain area i.e. _How should localized validation work?_.
-
 
