@@ -1,13 +1,13 @@
 Creating a new PO message file from the template.
 
-```sh
+```bash
 msginit -l <locale> -i message_default.pot -o <locale>/LC_MESSAGES/default.po \
    --no-translator
-}}}
+```
 
 Using `xgettext` tool for extracting message strings as an alternative to `li3 g11n extract`.
 
-```sh
+```bash
 cd <your app directory>
 xgettext $(find . -name "*.php") -o resources/g11n/message_default.pot \
    --from-code=utf-8 \
