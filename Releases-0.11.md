@@ -1,3 +1,27 @@
+# Lithium 0.11
+
+Released 2012-10-11
+
+## New Features
+
+ * [Authentication validators](http://localhost/lithium/docs/lithium/security/auth/adapter/Form::_validate)
+ * 100% PDO relational database adapters (thanks [Davey Shafik](http://twitter.com/dshafik))
+ * [Encrypted cookies](http://lithify.me/docs/lithium/storage/session/strategy/Encrypt)
+ * [Continuation routes](https://github.com/UnionOfRAD/lithium/blob/master/tests/cases/net/http/RouterTest.php#L636)
+
+
+## API Breaks
+
+ * Property rename: `net\http\Request::$params` is now `net\http\Request::$query`
+ * Method removed: `net\http\Service::connection()`; the connection is now accessible through a public `$connection` property
+ * Static class to `invokeMethod()` with more than 5 parameters may experience inheritance issues (see [- Replacing `call_user_func_array()` with `forward_static_call()` array so that late static binding can be used. WARNING: this may break static method calls to ::invokeMethod() with more than five params and which are not using late static binding accordingly.] for details)
+ * The second parameter to `Command::columns()` has changed to enable colorized output
+ * The `Form` auth adapter now uses bcrypt by default, instead of SHA-hashing and querying; [see the documentation](http://lithify.me/docs/lithium/security/auth/adapter/Form) for how to configure the adapter to follow the previous behavior (refer to the _Pre-Query Filtering_ section)
+ * `Media::render()` now returns a `Response` object instead of accepting one by reference; this affects any filters applied to `render()`.
+ * For `Request` and `Response` classes, use of the `$type` property (or meta-property) has been replaced with the `type()` method
+
+## Changes
+
 **Adam Royle (7):**
  - Fix `lithium\action\Controller` so it doesn't modify the data array when there is only a single element in the array.
  - Fixing `lithium\util\Validator::check()` to allow null values when `skipEmpty == true`.
@@ -437,7 +461,7 @@
  - QA: replacing spaces with tabs where appropriate.
  - QA: enforcing camelBack syntax on variables.
  - QA: enforcing camelBack on functions.
- - WARING BC Break! Auth: adding 'persist' option to scope database fields. This breaks BC if you previously stored a field with the name 'password' in the session. Implements #458
+ - WARNING: BC Break: Auth: adding 'persist' option to scope database fields. This breaks BC if you previously stored a field with the name 'password' in the session. Implements #458
  - Auth: Refactoring auth persist functionality and minor qa fixes.
  - QA: fixing variable names, line endings and comments. Also changing private methods to protected ones.
  - Test: make collectLines method public in alignment to similar methods in this namespace. Was intended to be public since it was lacking the _ prefix.
@@ -773,7 +797,7 @@
  - Fixes #111 test cases/suggested fix submitted by @jamalso. Thanks!     Now '\action\Request` will properly determine url from `REQUEST_URI` if `$_GET['url']` is not set.
  - Adding realm to `\auth\adapter\HttpTest` so tests pass when app directory is renamed.
  - Adding ignore_errors and follow_location options to `\net\http\Request::to('context')`
- - BREAK: Refactoring `Socket` and `Service` classes so connections are more configurable.     Removed `Service::connection()` method. Added `Service::_init()` for initializng the `Socket` connection.     Added magic method to handle any HTTP method.
+ - BREAK: Refactoring `Socket` and `Service` classes so connections are more configurable. Removed `Service::connection()` method. Added `Service::_init()` for initializng the `Socket` connection. Added magic method to handle any HTTP method.
  - Only print console environment reminder if `--env` is not set.
  - Removing bad test from TestTest.
  - Fixes #38     Adding `classes` to the config passed in \http\Service::_init()     Making `\net\Socket::open()` return false     bringing `\data\source\http\adapter\MockSocket` in line with recent changes.
@@ -800,7 +824,7 @@
  - Couple more changes to reflect the new tests added in #536.
  - Adds a plain and silent option to Command.     If `--plain`, then no styles are displayed.     If `--silent`, then only error is output.
  - fix Curl tests for options setting.
- - WARNING: BC break. Use `type` method. to properly set Content-Type on all Request/Responses.     Message bodies automatically encoded/decoded for convenience.
+ - WARNING: BC break. Use `type` method. to properly set Content-Type on all Request/Responses. Message bodies automatically encoded/decoded for convenience.
  - Fixing up some more failing tests related to `type()` changes.
  - Making Service delete return the empty body again.
  - Adding test for encoded messages in \action\Response.     Reorganizing some tests to make it clearer what is tested.
