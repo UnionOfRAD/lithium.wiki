@@ -10,7 +10,7 @@ Released 2012-10-11
 
 ## New Features
 
- * [Authentication validators](http://localhost/lithium/docs/lithium/security/auth/adapter/Form::_validate)
+ * [Authentication validators](http://lithify.me/docs/lithium/security/auth/adapter/Form::_validate)
  * 100% PDO relational database adapters (thanks [Davey Shafik](http://twitter.com/dshafik))
  * [Encrypted cookies](http://lithify.me/docs/lithium/storage/session/strategy/Encrypt)
  * [Continuation](https://gist.github.com/1512502) [routes](https://github.com/UnionOfRAD/lithium/blob/master/tests/cases/net/http/RouterTest.php#L636)
