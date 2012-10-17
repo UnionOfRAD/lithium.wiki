@@ -20,7 +20,7 @@ Released 2012-10-11
  * Static calls to `invokeMethod()` with more than 5 parameters may experience inheritance issues (see [2a6ccf7](https://github.com/UnionOfRAD/lithium/commit/2a6ccf7a0f58e66ebcb163056a7abd16808b279a) for details)
  * The second parameter to `Command::columns()` has changed to enable colorized output
  * The `Form` auth adapter now uses bcrypt by default, instead of SHA-hashing and querying; [see the documentation](http://lithify.me/docs/lithium/security/auth/adapter/Form) for how to configure the adapter to follow the previous behavior (refer to the _Pre-Query Filtering_ section)
- * `Media::render()` now returns a `Response` object instead of accepting one by reference; this affects any filters applied to `render()`.
+ * `Media::render()` now returns a `Response` object instead of accepting one by reference; this affects any filters applied to `render()`
  * For `Request` and `Response` classes, use of the `$type` property (or meta-property) has been replaced with the `type()` method
 
 ## Changes
