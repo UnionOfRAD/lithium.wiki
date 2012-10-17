@@ -2,6 +2,12 @@
 
 Released 2012-10-11
 
+## Summary
+
+ * ~700 commits
+ * > 60 contributors
+ * ~16 months (sorry!)
+
 ## New Features
 
  * [Authentication validators](http://localhost/lithium/docs/lithium/security/auth/adapter/Form::_validate)
