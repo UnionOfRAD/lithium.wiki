@@ -8,6 +8,9 @@ Released 2012-10-11
  * 100% PDO relational database adapters (thanks [Davey Shafik](http://twitter.com/dshafik))
  * [Encrypted cookies](http://lithify.me/docs/lithium/storage/session/strategy/Encrypt)
  * [Continuation routes](https://github.com/UnionOfRAD/lithium/blob/master/tests/cases/net/http/RouterTest.php#L636)
+ * [Easier configuration of common environment detection patterns](https://github.com/UnionOfRAD/lithium/blob/master/tests/cases/core/EnvironmentTest.php#L137)
+ * [New `Multibyte` class](http://lithify.me/docs/lithium/g11n/Multibyte)
+ * [Environments-based, per-library CDN support through `Libraries` configuration](https://github.com/UnionOfRAD/lithium/blob/master/tests/cases/net/http/MediaTest.php#L154)
 
 
 ## API Breaks
