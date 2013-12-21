@@ -4,7 +4,7 @@ This is where we keep and maintain several documents which aren't part of the of
 
 ## Getting Started
 
- * [What is Lithium?](https://github.com/UnionOfRAD/lithium/blob/master/README.md)
+ * [What is Lithium?](https://github.com/UnionOfRAD/lithium/blob/master/readme.md)
  * [**Participate / Get Help**](https://github.com/UnionOfRAD/lithium/wiki/Participate)
  * [The Manual](http://lithify.me/docs/manual)
  * [API Documentation](http://lithify.me/docs/lithium)
