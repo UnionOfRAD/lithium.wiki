@@ -1,35 +1,60 @@
-## Presentations
+### Presentations
 
-**The State of Lithium** by Nate Abele, Lithium NYC meetup, 02/07/2012, [slides](http://www.slideshare.net/nateabele/the-state-of-lithium), [video](http://www.ustream.tv/recorded/20292189)
+**The State of Lithium** 
+by Nate Abele, Lithium NYC meetup, 02/07/2012, 
+[slides](http://www.slideshare.net/nateabele/the-state-of-lithium), 
+[video](http://www.ustream.tv/recorded/20292189)
+> An update on the state of the Lithium PHP framework, given at the inaugural Lithium NYC meetup, Feb. 7th, 2012.
 
-**The Lithium Way - An introduction to the most rad framework™** by James Fuller, South Florida PHP Users Group, 11/09/2011, [slides](http://www.slideshare.net/jblotus/the-lithium-way-intro-to-lithium-php-framework)
+**The Lithium Way - An introduction to the most rad framework™** by James Fuller, South Florida PHP Users Group, 11/09/2011, 
+[slides](http://www.slideshare.net/jblotus/the-lithium-way-intro-to-lithium-php-framework)
 
-**PHP, Lithium and MongoDB** by Mitch Pirtle, MongoBoston, 09/20/2010, [slides](http://www.slideshare.net/spacemonkeylabs/php-lithium-and-mongodb)
+**Introducing the Lithium PHP Framework** by Nate Abele, BostonPHP, 06/08/2011 
+[video](http://vimeo.com/26183322), 
+[announcement](http://www.meetup.com/bostonphp/events/15553713/)
+> Come learn about a new PHP Framework that some are touting as a potential game changer for PHP. If you are using any of the popular PHP frameworks like CakePHP, Symfony, Zend, or CodeIgniter - then you owe it to yourself to check out what Lithium has to offer... Lithium is a framework for PHP 5.3+ that is focused on quality, speed, and flexibility. It's a set of no-nonsense philosophies and tools that enable you to build better applications, in less time, without sacrificing quality or extensibility. Lithium understands distributed storage and caching, queuing systems, micro-dispatch frameworks, with integrated support for document oriented databases like CouchDB and MongoDB, alongside relational databases like MySQL and PostgreSQL. Lithium's architecture allows you to get your application up and running quickly, and still allows you to take control of the framework to support the requirements of your application. This presentation will be presented by Nate Abele who is the co-founder of Lithium framework. Prior to this, he was the lead developer of the very popular Cake PHP framework. Nate has been a member of Boston PHP for a long time, and we are really excited to have him come talk about Lithium.
+
+**PHP, Lithium and MongoDB** by Mitch Pirtle, MongoBoston, 09/20/2010, 
+[slides](http://www.slideshare.net/spacemonkeylabs/php-lithium-and-mongodb)
 
 **New Features in PHP 5.3 and Lithium Framework** by Garrett Woodworth, LAPHP, 03/31/2010
 
-**Lithium: The Framework for People Who Hate Frameworks by Nate Abele & Joël Perras, ConFoo, 03/11/2010, [slides](http://www.slideshare.net/nateabele/lithium-the-framework-for-people-who-hate-frameworks)
+**Lithium: The Framework for People Who Hate Frameworks** by Nate Abele & Joël Perras, ConFoo, 03/11/2010, [slides](http://www.slideshare.net/nateabele/lithium-the-framework-for-people-who-hate-frameworks)
+> This is the presentation was given at ConFoo on March 11th by Nate Abele and Joël Perras, and is an introduction to the architectural problems with other frameworks that Lithium was designed to address, and how it addresses them. It also introduces programming paradigms like functional and aspect-oriented programming which address issues that OOP doesn't account for. 
 
-**PHP 5.3 and Lithium: the most rad php framework** by Garret Woodwort, Orange County PHP meetup, 02/24/2010,[slides](http://www.slideshare.net/gwoo/li3-ocphp), [write-up](http://davejesch.com/technology/lithium-php-framework/)
+> Finally, the talk provides a quick overview of the innovative and unparalleled features that Lithium provides, including the data layer, which supports both relational and non-relational databases.
 
-**The Future of CakePHP is Lithium** by Nate Abele, NYPHP, 01/26/2010, [slides](http://www.nyphp.org/resources/Lithium-CakePHP-Origins.pdf), [video](http://www.ustream.tv/recorded/7728627)
+**PHP 5.3 and Lithium: the most rad php framework** by Garret Woodwort, Orange County PHP meetup, 02/24/2010,
+[slides](http://www.slideshare.net/gwoo/li3-ocphp), 
+[write-up](http://davejesch.com/technology/lithium-php-framework/)
+> The presentation covers the new features in php 5.3 and goes on to show how they are used in Lithium, the most rad php framework.
 
-**Introducing the Lithium PHP Framework** by Nate Abele, BostonPHP, 06/08/2011 [video](http://vimeo.com/26183322), [announcement](http://www.meetup.com/bostonphp/events/15553713/)
+**The Future of CakePHP is Lithium** by Nate Abele, NYPHP, 01/26/2010, 
+[slides](http://www.nyphp.org/resources/Lithium-CakePHP-Origins.pdf), 
+[video](http://www.ustream.tv/recorded/7728627)
+> Wow - it's 2010. The future is here and appropriately we'll look to CakePHP lead cosmonaut Nate Abele to take us on an odyssey of both Cake and PHP. Join us this January as we mark NYPHP's ninth year and sit back while the monolith evolves your understanding of HAL CakePHP and the future of PHP frameworks - and we'll see you in 3001.
 
-## Interviews
+### Interviews
 
 **Future of PHP: Lithium - Part 2**, Engine Yard Podcast hosted by Davey Shafik with Nate Abele, Garrett Woodworth, 03/30/2031, [audio](https://www.engineyard.com/podcast/future-of-php-part-2-lithium)
+> Our own Davey Shafik interviews the core contributors and biggest fans of the Lithium framework. The panelists reflect on the direction of Lithium large milestones and a few things to come. Lithium is an awesome PHP project that aims to be the most RAD framework while providing tools to produce the highest quality code. 
+> Topics covered: *The current state of Lithium *Working with PHP 5.4 and 5.5 *Angular.js and Lithium *The PSRs that are being implemented
 
 **Lithium and Boating**, Engine Yard Podcast hosted by Elizabeth Naramore with Garrett Woodwort, 06/15/2012, [audio](https://www.engineyard.com/podcast/lithium-and-boating)
+> On the heels of our Lithium sponsorship announcement, Elizabeth Naramore interviews Garrett Woodworth (fondly known as Gwoo) about the roots of Lithium, where it's going, and how he develops it on a boat.
 
 **Future of PHP: Lithium**, Engine Yard Podcast hosted by Elizabeth Naramore with Nate Abele, Garrett Woodworth, and John Anderson, 12/02/2011, [audio](https://www.engineyard.com/podcast/future-of-php-lithium)
+> Lithium may seem like a relative newcomer to the PHP Framework landscape, but it has amassed a collection of die hard followers because of its simplicity, power, and extensibility. If you're one of the Lithium army, or if you just want to learn more about where it's going, check out this podcast discussion with Lithium core contributors Nate Abele, Garrett Woodworth, and John Anderson. Elizabeth Naramore moderates the discussion about what is on the horizon for Lithium, both short and long term.
 
 **WebDevRadio - Episode 76: Lithium Framework for PHP** with Nate Abele and Garrett Woodworth, 04/30/2010, [audio](http://webdevradio.com/2010/04/episode-76-lithium-framework-for-php-2/)
 
-## Press
+### Press
 
 **Engine Yard Sponsors the Lithium Framework** by Elizabeth Naramore, 06/13/2012, [post](https://blog.engineyard.com/2012/engine-yard-sponsors-the-lithium-framework)
+> We are proud to announce that Engine Yard is now the first official sponsor of the open source project, the Lithium PHP framework. We believe that Lithium holds a great deal of promise and we want to help it reach its full potential. [...]
 
 **PHP-Framework Lithium im Aufwind**, heise Developer, 06/14/2012, [article](http://www.heise.de/developer/meldung/PHP-Framework-Lithium-im-Aufwind-1617610.html)
-
+> Das PHP-Framework Lithium befindet sich im Aufwind – mit Engine Yard hat sich jetzt ein erster kommerzieller Sponsor für das Projekt gefunden. Neben rein finanzieller Unterstützung will der PaaS-Anbieter Lithium auch ideell vorantreiben [...]
+ 
 **Engine Yard Sponsors the Lithium Framework**, phpdeveloper.com, [post](http://www.phpdeveloper.org/news/18095)
+
