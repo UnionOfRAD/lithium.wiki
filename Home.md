@@ -16,7 +16,7 @@ This is where we keep and maintain several documents which aren't part of the of
 
  * [[Roadmap]]
  * [[Contributing]]
- * [[Contributors]]
+ * [Contributors](https://github.com/UnionOfRAD/lithium/graphs/contributors)
  * [[Editors]]
  * [[Benchmarking]]
  * [[Translation Tools]]
