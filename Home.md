@@ -8,6 +8,7 @@ This is where we keep and maintain several documents which aren't part of the of
  * [**Participate / Get Help**](https://github.com/UnionOfRAD/lithium/wiki/Participate)
  * [The Manual](http://lithify.me/docs/manual)
  * [API Documentation](http://lithify.me/docs/lithium)
+ * Lots of [[Presentations, Press, Audio and Video]]
  * About the Lithium [[Community]]
  * [Lithium Sphere](http://sphere.orchestra.io/)
  * [[Requirements]]
