@@ -11,7 +11,7 @@ This is where we keep and maintain several documents which aren't part of the of
  * Lots of [[Presentations, Press, Audio and Video]]
  * About the Lithium [[Community]]
  * [Lithium Sphere](http://sphere.orchestra.io/)
- * [[Requirements]]
+ * [Requirements](http://lithify.me/docs/manual/getting-started/requirements.wiki)
  
 ## Development
 
