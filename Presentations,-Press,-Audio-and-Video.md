@@ -52,7 +52,7 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 ### Interviews
 
-**Future of PHP: Lithium - Part 2**, Engine Yard Podcast hosted by Davey Shafik with Nate Abele, Garrett Woodworth, 03/30/2031, [audio](https://www.engineyard.com/podcast/future-of-php-part-2-lithium)
+**Future of PHP: Lithium - Part 2**, Engine Yard Podcast hosted by Davey Shafik with Nate Abele, Garrett Woodworth, 03/30/2013, [audio](https://www.engineyard.com/podcast/future-of-php-part-2-lithium)
 > Our own Davey Shafik interviews the core contributors and biggest fans of the Lithium framework. The panelists reflect on the direction of Lithium large milestones and a few things to come. Lithium is an awesome PHP project that aims to be the most RAD framework while providing tools to produce the highest quality code. 
 > Topics covered: *The current state of Lithium *Working with PHP 5.4 and 5.5 *Angular.js and Lithium *The PSRs that are being implemented
 
@@ -61,6 +61,9 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 **Future of PHP: Lithium**, Engine Yard Podcast hosted by Elizabeth Naramore with Nate Abele, Garrett Woodworth, and John Anderson, 12/02/2011, [audio](https://www.engineyard.com/podcast/future-of-php-lithium)
 > Lithium may seem like a relative newcomer to the PHP Framework landscape, but it has amassed a collection of die hard followers because of its simplicity, power, and extensibility. If you're one of the Lithium army, or if you just want to learn more about where it's going, check out this podcast discussion with Lithium core contributors Nate Abele, Garrett Woodworth, and John Anderson. Elizabeth Naramore moderates the discussion about what is on the horizon for Lithium, both short and long term.
+
+**Nerd Radio** hosted by Garth Braithwaite and Leif Wells with, [audio](http://blog.nerdradio.com/post/5805621414/lithium), 2011
+> Joined by Nate Abele and Garrett Woodworth (Gwoo) to discuss their latest project, Lithium, the most rad PHP framework. Then the episode nerds out until it fizzles and we turn the mics off.
 
 **WebDevRadio - Episode 76: Lithium Framework for PHP** with Nate Abele and Garrett Woodworth, 04/30/2010, [audio](http://webdevradio.com/2010/04/episode-76-lithium-framework-for-php-2/)
 
@@ -71,10 +74,6 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 [announcenment](http://www.phparch.com/2009/11/phparchitect-podcast-bakenshake/), [audio](https://dl.dropboxusercontent.com/u/1578287/phparch-podcast-2009-11-12.mp3)
 > In this episode, which shall henceforth be referred to as the one where we finally tell Tweeps who think we’re boring how we really feel about them, our special guest is Nate Abele, original co-developer of the CakePHP framework.
 
-**Nerd Radio** hosted by Garth Braithwaite and Leif Wells with, [audio](http://blog.nerdradio.com/post/5805621414/lithium), 2011
-> Joined by Nate Abele and Garrett Woodworth (Gwoo) to discuss their latest project, Lithium, the most rad PHP framework. Then the episode nerds out until it fizzles and we turn the mics off.
-
-Join us as we talk to Nate about the goals of Lithum and the trials of setting up an open source project.
 ### Press
 
 **Engine Yard Sponsors the Lithium Framework** by Elizabeth Naramore, 06/13/2012, [post](https://blog.engineyard.com/2012/engine-yard-sponsors-the-lithium-framework)
