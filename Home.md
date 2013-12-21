@@ -15,7 +15,7 @@ This is where we keep and maintain several documents which aren't part of the of
 ## Development
 
  * [[Roadmap]]
- * [[Contributing]]
+ * [Contributing](http://lithify.me/docs/manual/appendices/contributing.wiki)
  * [Contributors](https://github.com/UnionOfRAD/lithium/graphs/contributors)
  * [[Editors]]
  * [[Benchmarking]]
