@@ -245,23 +245,25 @@ Casts must not have any whitespace inside the cast, must only use long type name
 ## Functions
 
 Function names should be written in _camelBack_.
-
-	function longFunctionName() {
-	  // ...
-	}
+```php
+function longFunctionName() {
+    // ...
+}
+```
 
 Functions should be called **without space** between function's name and starting bracket. There should be **one space** between every parameter of a function call.
 
 	$var = foo($bar, $bar2, $bar3);
 
 Example of a function definition:
-
-	function someFunction($arg1, $arg2 = '') {
-		if ($foo == $bar) {
-			$foo++;
-		}
-		return $bar;
+```php
+function someFunction($arg1, $arg2 = '') {
+	if ($foo == $bar) {
+		$foo++;
 	}
+	return $bar;
+}
+```
 
 Parameters with a default value, should be placed last in function definition. Try to **make your functions return something**, at least `true` or `false` - so it can be determined whether the function call was successful.
 
@@ -314,10 +316,11 @@ There are a few exceptions to the singularity rule:
 ### Name
 
 Class names should be written in _CamelCase_, for example:
-
-	class Foo {
-	   // ...
-	}
+```php
+class Foo {
+     // ...
+}
+````
 
 Class names should always be singular nouns, i.e. ```Dispatcher```, ```PagesController``` or ```Environment```, unless they are __collection__ classes.
 
