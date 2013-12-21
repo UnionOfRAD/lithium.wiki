@@ -65,6 +65,17 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 **WebDevRadio - Episode 76: Lithium Framework for PHP** with Nate Abele and Garrett Woodworth, 04/30/2010, [audio](http://webdevradio.com/2010/04/episode-76-lithium-framework-for-php-2/)
 
+**php|architect podcast: oddWeek #003** hosted by Cal Evans, Keith Casey with Nate Abele, 02/19/2010, [announcement](http://www.phparch.com/2010/02/php-architect-podcast-oddweek-003/)
+> This week’s special guest is Nate Abele, founder of the new PHP framework Lithium.
+
+**php|architect Podcast: Bake'n'Shake** hosted by Marco Tabini with Nate Abele, Keith Casey, Cal Evans, Davey Shafik, Beth Tucker Long, 07/2009, 
+[announcenment](http://www.phparch.com/2009/11/phparchitect-podcast-bakenshake/), [audio](https://dl.dropboxusercontent.com/u/1578287/phparch-podcast-2009-11-12.mp3)
+> In this episode, which shall henceforth be referred to as the one where we finally tell Tweeps who think we’re boring how we really feel about them, our special guest is Nate Abele, original co-developer of the CakePHP framework.
+
+**Nerd Radio** hosted by Garth Braithwaite and Leif Wells with, [audio](http://blog.nerdradio.com/post/5805621414/lithium), 2011
+> Joined by Nate Abele and Garrett Woodworth (Gwoo) to discuss their latest project, Lithium, the most rad PHP framework. Then the episode nerds out until it fizzles and we turn the mics off.
+
+Join us as we talk to Nate about the goals of Lithum and the trials of setting up an open source project.
 ### Press
 
 **Engine Yard Sponsors the Lithium Framework** by Elizabeth Naramore, 06/13/2012, [post](https://blog.engineyard.com/2012/engine-yard-sponsors-the-lithium-framework)
@@ -75,3 +86,5 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
  
 **Engine Yard Sponsors the Lithium Framework**, phpdeveloper.com, [post](http://www.phpdeveloper.org/news/18095)
 
+**A Japanese PHP Magazine**, 2010
+![mag](https://dl.dropboxusercontent.com/u/1578287/lithium_japan_magazine.jpg)
