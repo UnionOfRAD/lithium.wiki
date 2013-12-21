@@ -1,5 +1,3 @@
-# The Community
-
 Lithium is not just a framework, but the embodiment of a community. This community is dedicated to open collaboration and friendly discourse, with the goal of producing better quality software.
 
 Most importantly, you are invited to [[participate]]. As with any communities there are some rules and conventions. In order for everyone to have a productive and positive experience, we ask that every member familiarizes themselves with the guidelines below. We do not want to have to tell you what would happen if the guidelines are not followed. ;-)
