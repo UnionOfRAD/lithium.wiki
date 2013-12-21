@@ -19,11 +19,12 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 **Lithium - the most RAD framework for PHP 5.3+** by Yoan Blanc, [slides](http://yoan.dosimple.ch/misc/li3/slides.html)
 
 
-**Less Time, Less Code, Less Headache** by Nate Abele, 03/05/2011
+**Less Time, Less Code, Less Headache** by Nate Abele, 03/05/2011,
 [slides](http://www.slideshare.net/nateabele/less-time-less-code-less-headache)
 > Learn how developing with the Lithium framework for PHP 5.3+ not only allows you to develop applications on tighter deadlines, but how Lithium's unique, superior architecture allows much-improved maintainability over the life of your apps.
 
-**Lithium: The Framework for People Who Hate Frameworks, Tokyo Edition** by Nate Abele & Joël Perras, phpmatsuri Tokyo, 10/12/2010
+**Lithium: The Framework for People Who Hate Frameworks, Tokyo Edition** by Nate Abele & Joël Perras, phpmatsuri Tokyo, 10/12/2010, 
+[slides](http://www.slideshare.net/nateabele/lithium-the-framework-for-people-who-hate-frameworks-tokyo-edition)
 > This is the updated version of Joël and my standard Lithium talk, with a few tweaks and updates since the last time we gave it.
 
 **Building Lithium Apps** by Nate Abele, Pace University NYC, 19/10/2010
@@ -40,7 +41,7 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 > Finally, the talk provides a quick overview of the innovative and unparalleled features that Lithium provides, including the data layer, which supports both relational and non-relational databases.
 
-**PHP 5.3 and Lithium: the most rad php framework** by Garret Woodwort, Orange County PHP meetup, 02/24/2010,
+**PHP 5.3 and Lithium: the most rad php framework** by Garret Woodworth, Orange County PHP meetup, 02/24/2010,
 [slides](http://www.slideshare.net/gwoo/li3-ocphp), 
 [write-up](http://davejesch.com/technology/lithium-php-framework/)
 > The presentation covers the new features in php 5.3 and goes on to show how they are used in Lithium, the most rad php framework.
