@@ -8,7 +8,6 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 **The Lithium Way - An introduction to the most rad framework™** by James Fuller, South Florida PHP Users Group, 11/09/2011, 
 [slides](http://www.slideshare.net/jblotus/the-lithium-way-intro-to-lithium-php-framework)
-[write-up](http://www.jblotus.com/2011/11/14/the-lithium-way-introduction-to-lithium-php-slides/)
 
 **The Zen of Lithium** by Nate Abele, BostonPHP, 06/08/2011, 
 [video](http://vimeo.com/26183322), 
@@ -87,4 +86,5 @@ Join us as we talk to Nate about the goals of Lithum and the trials of setting u
 **Engine Yard Sponsors the Lithium Framework**, phpdeveloper.com, [post](http://www.phpdeveloper.org/news/18095)
 
 **A Japanese PHP Magazine**, 2010
+
 ![mag](https://dl.dropboxusercontent.com/u/1578287/lithium_japan_magazine.jpg)
