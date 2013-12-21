@@ -8,11 +8,28 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 **The Lithium Way - An introduction to the most rad framework™** by James Fuller, South Florida PHP Users Group, 11/09/2011, 
 [slides](http://www.slideshare.net/jblotus/the-lithium-way-intro-to-lithium-php-framework)
+[write-up](http://www.jblotus.com/2011/11/14/the-lithium-way-introduction-to-lithium-php-slides/)
 
-**Introducing the Lithium PHP Framework** by Nate Abele, BostonPHP, 06/08/2011 
+**The Zen of Lithium** by Nate Abele, BostonPHP, 06/08/2011, 
 [video](http://vimeo.com/26183322), 
+[slides](http://www.slideshare.net/nateabele/the-zen-of-lithium),
 [announcement](http://www.meetup.com/bostonphp/events/15553713/)
 > Come learn about a new PHP Framework that some are touting as a potential game changer for PHP. If you are using any of the popular PHP frameworks like CakePHP, Symfony, Zend, or CodeIgniter - then you owe it to yourself to check out what Lithium has to offer... Lithium is a framework for PHP 5.3+ that is focused on quality, speed, and flexibility. It's a set of no-nonsense philosophies and tools that enable you to build better applications, in less time, without sacrificing quality or extensibility. Lithium understands distributed storage and caching, queuing systems, micro-dispatch frameworks, with integrated support for document oriented databases like CouchDB and MongoDB, alongside relational databases like MySQL and PostgreSQL. Lithium's architecture allows you to get your application up and running quickly, and still allows you to take control of the framework to support the requirements of your application. This presentation will be presented by Nate Abele who is the co-founder of Lithium framework. Prior to this, he was the lead developer of the very popular Cake PHP framework. Nate has been a member of Boston PHP for a long time, and we are really excited to have him come talk about Lithium.
+> "The Zen of Lithium" provides an overview of some of the philosophies behind the Lithium framework.
+
+**Lithium - the most RAD framework for PHP 5.3+** by Yoan Blanc, [slides](http://yoan.dosimple.ch/misc/li3/slides.html)
+
+
+**Less Time, Less Code, Less Headache** by Nate Abele, 03/05/2011
+[slides](http://www.slideshare.net/nateabele/less-time-less-code-less-headache)
+> Learn how developing with the Lithium framework for PHP 5.3+ not only allows you to develop applications on tighter deadlines, but how Lithium's unique, superior architecture allows much-improved maintainability over the life of your apps.
+
+**Lithium: The Framework for People Who Hate Frameworks, Tokyo Edition** by Nate Abele & Joël Perras, phpmatsuri Tokyo, 10/12/2010
+> This is the updated version of Joël and my standard Lithium talk, with a few tweaks and updates since the last time we gave it.
+
+**Building Lithium Apps** by Nate Abele, Pace University NYC, 19/10/2010
+[slides](http://www.slideshare.net/nateabele/building-lithium-apps)
+> Building Lithium Apps (Like a Boss) was a workshop presented on the structure and philosophy of the Lithium framework and its applications, and how best to take advantage of them.
 
 **PHP, Lithium and MongoDB** by Mitch Pirtle, MongoBoston, 09/20/2010, 
 [slides](http://www.slideshare.net/spacemonkeylabs/php-lithium-and-mongodb)
@@ -29,10 +46,10 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 [write-up](http://davejesch.com/technology/lithium-php-framework/)
 > The presentation covers the new features in php 5.3 and goes on to show how they are used in Lithium, the most rad php framework.
 
-**The Future of CakePHP is Lithium** by Nate Abele, NYPHP, 01/26/2010, 
-[slides](http://www.nyphp.org/resources/Lithium-CakePHP-Origins.pdf), 
+**The Origin of Lithium** by Nate Abele, NYPHP, 01/26/2010, 
+[slides](http://www.slideshare.net/nateabele/the-origin-of-lithium), 
 [video](http://www.ustream.tv/recorded/7728627)
-> Wow - it's 2010. The future is here and appropriately we'll look to CakePHP lead cosmonaut Nate Abele to take us on an odyssey of both Cake and PHP. Join us this January as we mark NYPHP's ninth year and sit back while the monolith evolves your understanding of HAL CakePHP and the future of PHP frameworks - and we'll see you in 3001.
+> This talk is an overview of the history of the PHP language and major framework projects that have emerged in the last 5 years. It examines what we've learned in the development of these frameworks, how that education has been brought to bear in Lithium. 
 
 ### Interviews
 
