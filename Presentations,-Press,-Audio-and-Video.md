@@ -1,5 +1,10 @@
 ### Presentations
 
+**Lithium: the framework with the best of both worlds** by Richard McIntyre, PHPNW, 08/05/2012,
+[slides](http://www.slideshare.net/RichardMcIntyre/lithium-best),
+[announcement](http://conference.phpnw.org.uk/phpnw12/schedule/richard-mcintyre/)
+> Frameworks tend to lean in either of 2 directions 1) Convention over configuration 2) Fully customizable but require large amount of architectural decisions After using a large amount of frameworks for both work and pleasure, finding Lithium which contains a healthy balance of default conventions but having true freedom to customize and configure your project both within the framework boundaries and by bending them makes this tool one of the most developer happy framework tools to use. [...]
+
 **The State of Lithium** 
 by Nate Abele, Lithium NYC meetup, 02/07/2012, 
 [slides](http://www.slideshare.net/nateabele/the-state-of-lithium), 
@@ -17,7 +22,6 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 > "The Zen of Lithium" provides an overview of some of the philosophies behind the Lithium framework.
 
 **Lithium - the most RAD framework for PHP 5.3+** by Yoan Blanc, [slides](http://yoan.dosimple.ch/misc/li3/slides.html)
-
 
 **Less Time, Less Code, Less Headache** by Nate Abele, 03/05/2011,
 [slides](http://www.slideshare.net/nateabele/less-time-less-code-less-headache)
