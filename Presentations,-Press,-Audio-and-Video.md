@@ -5,6 +5,9 @@
 [announcement](http://conference.phpnw.org.uk/phpnw12/schedule/richard-mcintyre/)
 > Frameworks tend to lean in either of 2 directions 1) Convention over configuration 2) Fully customizable but require large amount of architectural decisions After using a large amount of frameworks for both work and pleasure, finding Lithium which contains a healthy balance of default conventions but having true freedom to customize and configure your project both within the framework boundaries and by bending them makes this tool one of the most developer happy framework tools to use. [...]
 
+**Lithium - use \lithium\core\Object** by John Anderson, UPHPU Meeting, 02/17/2012,
+[slides](http://www.slideshare.net/andersonjohnd/uphpu-meeting-february-17-2012)
+
 **The State of Lithium** 
 by Nate Abele, Lithium NYC meetup, 02/07/2012, 
 [slides](http://www.slideshare.net/nateabele/the-state-of-lithium), 
@@ -38,6 +41,10 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 **PHP, Lithium and MongoDB** by Mitch Pirtle, MongoBoston, 09/20/2010, 
 [slides](http://www.slideshare.net/spacemonkeylabs/php-lithium-and-mongodb)
 
+**Mongodb and Totsy - E-commerce Case Study** by Mitch Pirtle, MongoChicago, 08/21/2010,
+[slides](http://www.slideshare.net/spacemonkeylabs/mongodb-and-totsy-ecommerce-case-study)
+> Deck from MongoChicago, providing a case study on the implementation of the totsy.com website using MongoDB and the Lithium framework
+
 **New Features in PHP 5.3 and Lithium Framework** by Garrett Woodworth, LAPHP, 03/31/2010
 
 **Lithium: The Framework for People Who Hate Frameworks** by Nate Abele & Joël Perras, ConFoo, 03/11/2010, [slides](http://www.slideshare.net/nateabele/lithium-the-framework-for-people-who-hate-frameworks)
@@ -49,6 +56,9 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 [slides](http://www.slideshare.net/gwoo/li3-ocphp), 
 [write-up](http://davejesch.com/technology/lithium-php-framework/)
 > The presentation covers the new features in php 5.3 and goes on to show how they are used in Lithium, the most rad php framework.
+
+**Lithiumラボ #1** by Yusuke Ando, 01/30/2010,
+[slides](http://www.slideshare.net/yandod/lithium-labo-1)
 
 **The Origin of Lithium** by Nate Abele, NYPHP, 01/26/2010, 
 [slides](http://www.slideshare.net/nateabele/the-origin-of-lithium), 
