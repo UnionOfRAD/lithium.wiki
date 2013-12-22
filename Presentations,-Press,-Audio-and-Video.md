@@ -52,6 +52,9 @@ by Nate Abele, Lithium NYC meetup, 02/07/2012,
 
 > Finally, the talk provides a quick overview of the innovative and unparalleled features that Lithium provides, including the data layer, which supports both relational and non-relational databases.
 
+**Lithium - Un framework que pega como piña** by Mariano Iglesias, 03/08/2010, Grupo PHP Argentina,
+[slides](http://www.slideshare.net/grupophp/mariano-iglesias-lithium-un-framework-que-pega-como-pia)
+
 **PHP 5.3 and Lithium: the most rad php framework** by Garret Woodworth, Orange County PHP meetup, 02/24/2010,
 [slides](http://www.slideshare.net/gwoo/li3-ocphp), 
 [write-up](http://davejesch.com/technology/lithium-php-framework/)
