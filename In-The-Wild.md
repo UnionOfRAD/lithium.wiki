@@ -6,7 +6,7 @@ This page alphabetically lists selected projects _in the wild_ that are powered 
 
 #### Submit your own Project
 
-If you want to have your project appear here send an email to @davidpersson with the following details about your project:
+If you want to have your project appear here send an email to ____ with the following details about your project:
 
 * title
 * short description (1 or 2 sentences)
