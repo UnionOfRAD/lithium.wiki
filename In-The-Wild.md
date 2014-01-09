@@ -8,7 +8,7 @@ This page lists selected projects _in the wild_ that are powered by Lithium. It 
 
 #### Submit your own Project
 
-If you want to have your project appear here send an email with the subject `li3 - in the wild` to [David Persson](https://github.com/davidpersson) with the following details about your project:
+If you want to have your project to be listed send an email with the subject `li3 - in the wild` to [David Persson](https://github.com/davidpersson) with the following details about your project:
 
 * title
 * year the project launched 
