@@ -1,23 +1,24 @@
-This page alphabetically lists selected projects _in the wild_ that are powered by Lithium. It wants to showcase how widely Lithium is used for building websites, webapps, services, platforms, blogs and other interesting projects.
+This page lists selected projects _in the wild_ that are powered by Lithium. It wants to showcase how widely Lithium is used for building websites, webapps, services, platforms, blogs and other interesting projects.
 
-* 
-*
-*
+#### 2013
+
+[Cleptomanicx](http://cleptomanicx.com/) for Welfare Distribution GmbH by [Atelier Disko](http://atelierdisko.de)
+
+[Zero Waste Germany](http://0waste.de/) for Zero Waste Germany by [Atelier Disko](http://atelierdisko.de)
 
 #### Submit your own Project
 
 If you want to have your project appear here send an email with the subject `li3 - in the wild` to [David Persson](https://github.com/davidpersson) with the following details about your project:
 
 * title
-* short description (1 or 2 sentences)
 * year the project launched 
 * link to the project website
 * name of the author
-* link to the author's website
+* link to the author's website (optional)
 * name of the client 
-* link to the client's website
+* link to the client's website (optional)
 
-Both open and closed source projects are OK. We will be curating this list and thus it may be possible that your submission can not be included. For example we cannot include projects that exist solely on GitHub as that is not considered _in the wild_ ;) 
+Both open and closed source projects are OK. We will be curating this list and thus it may be possible that your submission can not be included. For example we cannot include projects that are libraries or similar projects. This is more a place for projects than for code.
 
 However we hope to include as many projects as possible and are happy about every submission.
 
