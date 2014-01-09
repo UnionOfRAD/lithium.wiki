@@ -18,7 +18,7 @@ If you want to have your project appear here send an email with the subject `li3
 * name of the client 
 * link to the client's website (optional)
 
-Both open and closed source projects are OK. We will be curating this list and thus it may be possible that your submission can not be included. For example we cannot include projects that are libraries or similar projects. This is more a place for projects than for code.
+Both open and closed source projects are OK. We will be curating this list and thus it may be possible that your submission can not be included. We cannot include projects like libraries or plugins to Lithium those are best found through the GitHub search. 
 
 However we hope to include as many projects as possible and are happy about every submission.
 
