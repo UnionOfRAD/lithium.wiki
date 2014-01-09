@@ -10,7 +10,7 @@ This is where we keep and maintain several documents which aren't part of the of
  * [API Documentation](http://lithify.me/docs/lithium)
  * Lots of [[Presentations, Press, Audio and Video]]
  * About the Lithium [[Community]]
- * [Lithium Sphere](http://sphere.orchestra.io/)
+ * See where [[In The Wild]] Lithium is already used
  * [Requirements](http://lithify.me/docs/manual/getting-started/requirements.wiki)
  
 ## Development
