@@ -6,6 +6,10 @@ This page lists selected projects _in the wild_ that are powered by Lithium. It 
 
 [Zero Waste Germany](http://0waste.de/) for Zero Waste Germany by [Atelier Disko](http://atelierdisko.de)
 
+#### 2012
+
+[Workana](https://www.workana.com/) by Workana LLC
+
 #### Submit your own Project
 
 If you want to have your project to be listed send an email with the subject `li3 - in the wild` to [David Persson](https://github.com/davidpersson) with the following details about your project:
