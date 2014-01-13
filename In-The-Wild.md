@@ -8,6 +8,8 @@ This page lists selected projects _in the wild_ that are powered by Lithium. It 
 
 #### 2012
 
+[dacardworld.com](http://www.dacardworld.com/) for Dave and Adam's Card World LLC by [Eric Cholis](http://www.ericcholis.com)
+
 [Workana](https://www.workana.com/) by Workana LLC
 
 #### Submit your own Project
