@@ -12,6 +12,10 @@ This page lists selected projects _in the wild_ that are powered by Lithium. It 
 
 [Workana](https://www.workana.com/) by Workana LLC
 
+#### 2011
+
+[The Friday Flyer](http://fridayflyer.com) for Friday Flyer by [David Golding](http://github.com/davidgolding)
+
 #### Submit your own Project
 
 If you want to have your project to be listed send an email with the subject `li3 - in the wild` to [David Persson](https://github.com/davidpersson) with the following details about your project:
