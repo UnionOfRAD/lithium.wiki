@@ -1,5 +1,9 @@
 This page lists selected projects _in the wild_ that are powered by Lithium. It wants to showcase how widely Lithium is used for building websites, webapps, services, platforms, blogs and other interesting projects.
 
+#### 2014
+
+[Pearson Clinical](http://pearsonclinical.com.au/) for Pearson Clinical by [bywave](http://bywave.com.au/)
+
 #### 2013
 
 [Cleptomanicx](http://cleptomanicx.com/) for Welfare Distribution GmbH by [Atelier Disko](http://atelierdisko.de)
