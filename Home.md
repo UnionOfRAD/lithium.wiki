@@ -1,22 +1,19 @@
 # Welcome to the Lithium Wiki!
 
-This is where we keep and maintain several documents which aren't part of the official manual. These include introductive/informational documents as well technical specifications and those relating to core development in general.
-
 ## Getting Started
 
- * [What is Lithium?](https://github.com/UnionOfRAD/lithium/blob/master/readme.md)
- * [**Participate / Get Help**](https://github.com/UnionOfRAD/lithium/wiki/Participate)
+ * [What is Lithium?](http://li3.me)
+ * [**Participate / Get Help**](http://li3.me/support)
  * [The Manual](http://li3.me/docs/manual)
  * [API Documentation](http://li3.me/docs/lithium)
- * Lots of [[Presentations, Press, Audio and Video]]
- * About the Lithium [[Community]]
- * See where [[In The Wild]] Lithium is already used
- * [Requirements](http://li3.me/docs/manual/getting-started/requirements.wiki)
+ * Lots of [Presentations, Press, Audio and Video](http://li3.me/present)
+ * About the Lithium [Community](http://li3.me/support)
+ * [Requirements](http://li3.me/docs/manual/installation/requirements.md)
  
 ## Development
 
  * [[Roadmap]]
- * [Contributing](http://li3.me/docs/manual/appendices/contributing.wiki)
+ * [Contributing](http://li3.me/development)
  * [Contributors](https://github.com/UnionOfRAD/lithium/graphs/contributors)
  * [[Editors]]
  * [[Benchmarking]]
