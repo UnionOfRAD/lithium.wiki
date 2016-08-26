@@ -1,18 +1,6 @@
 
 This page provides information for integrating Lithium with your favourite editor. This list of editors is ordered by pref.. alphabetically.
 
-## Komodo
-
-[Lithium Color Scheme for Komodo](http://horiajurcut.com/komodo-lithium-color-scheme)
-
-## PhpStorm
-
-PhpStorm settings, instructions and information can be found at in the [lithium_phpstorm](https://github.com/Howard3/Lithium_PhpStorm) project. 
-
-## TextMate
-
-Full integration with TextMate is provided through [lithium_textmate](http://dev.lithify.me/lithium_textmate).
-
 ## VIM
 
 As per current published Lithium code standards. Here are some useful lines to add to `~/.vimrc` to ensure compliance:
@@ -50,6 +38,4 @@ nnoremap <silent> <F5> :let _s=@/<Bar>:%s/\s\+$//e<CR>:%s/  /\t/eg<Bar>:let @/=_
 :autocmd BufWritePost *.php setlocal nobinary
 ```
 
-NOTICE: CakeMate is a 2-in-1 CakePHP shell and VIM plugin. Would be nice if someone were interested in porting to Lithium.
-(http://thechaw.com/cakemate/source/vendors/vim/plugins/cakephp.vim#highlight)
 
